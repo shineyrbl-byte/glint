@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "glint-daily",
+  "name": "glint-dailyy",
   "post": {
     "dir": "dist/client",
     "entrypoints": {
@@ -46,5 +46,8 @@
   "permissions": {
     "redis": true,
     "reddit": true
+  },
+  "dev": {
+    "subreddit": "glint_dailyy_dev"
   }
 }
