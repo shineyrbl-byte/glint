@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,324
+This is Glint, a daily puzzle for Reddit.
+
+2
+00:00:02,324 --> 00:00:06,496
+Every day there's one new board, and you get one beam of light.
+
+3
+00:00:06,496 --> 00:00:09,106
+Mirrors bounce the beam. Dark walls stop it.
+
+4
+00:00:09,106 --> 00:00:13,323
+Your goal is to light every crystal, and you get three shots.
+
+5
+00:00:13,323 --> 00:00:17,411
+Drag to aim. The guide shows the first leg and a hint of the first bounce.
+
+6
+00:00:17,411 --> 00:00:19,779
+The rest is reading the mirrors.
+
+7
+00:00:19,779 --> 00:00:23,457
+Fire, and watch it fly. Two crystals out of six.
+
+8
+00:00:23,457 --> 00:00:25,896
+Not bad for a first try.
+
+9
+00:00:25,896 --> 00:00:29,916
+Fine-tune with the arrows, a tenth of a degree at a time.
+
+10
+00:00:29,916 --> 00:00:32,350
+Five out of six. So close.
+
+11
+00:00:32,350 --> 00:00:35,130
+One last nudge. Every crystal lights up.
+
+12
+00:00:35,130 --> 00:00:36,847
+A perfect glint.
+
+13
+00:00:36,847 --> 00:00:43,934
+Then comes the best part. The crowd spectrum shows where everyone in the subreddit aimed, and the gold band is the perfect angle.
+
+14
+00:00:43,934 --> 00:00:46,294
+Most people missed it by a hair.
+
+15
+00:00:46,294 --> 00:00:51,374
+Share your result in the comments, keep your streak going, and wear it as flair.
+
+16
+00:00:51,374 --> 00:00:55,247
+Close the card, and the board shows you the perfect path.
+
+17
+00:00:55,247 --> 00:01:00,677
+A new board drops every day at midnight UTC Gentle on Monday, fiendish by Sunday.
+
+18
+00:01:00,677 --> 00:01:04,355
+Glint. One beam of light a day.
+

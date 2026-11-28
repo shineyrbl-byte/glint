@@ -1,4 +1,10 @@
 node_modules
 .DS_Store
 dist
-.env
+.envvideo/raw-*/
+video/panels/
+video/*.aiff
+video/*.wav
+video/*.mp4
+video/chk_*
+video/marks.json
