@@ -1,5 +1,7 @@
 # Devpost submission: Reddit's Game of the Day Hackathon 2026
 
+> ✅ Submitted 28 Nov 2026 · Reddit username u/One_Heat_979 · not a ported game · feedback survey submitted.
+
 ## Required links
 - **App listing:** https://developers.reddit.com/apps/glint-dailyy
 - **Demo post:** https://www.reddit.com/r/glint_dailyy_dev/comments/1y7p7dk/glint_28_saturday_nov_28_hard/

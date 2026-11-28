@@ -2,6 +2,8 @@
 
 **One beam of light a day.**
 
+> ✅ **Submitted to Reddit's Game of the Day Hackathon 2026** on 28 Nov 2026. Judges: play the [example post](https://www.reddit.com/r/glint_dailyy_dev/comments/1y7p7dk/glint_28_saturday_nov_28_hard/) on public r/glint_dailyy_dev. The app is uploaded but intentionally not published until after the hackathon.
+
 A daily puzzle for Reddit, built on Devvit Web. Every day there's a fresh board of mirrors, dark walls and crystals. Aim your one beam, fire, and watch it bounce. Light every crystal to get a *perfect glint*. You have three shots, and your best one counts.
 
 Then comes the fun part: the **crowd spectrum** shows where everyone in the sub aimed. You can see how close the community came to the razor-thin perfect angle, and how many nailed it first try.
@@ -9,6 +11,14 @@ Then comes the fun part: the **crowd spectrum** shows where everyone in the sub 
 **▶ Play: [today's Glint on r/glint_dailyy_dev](https://www.reddit.com/r/glint_dailyy_dev/comments/1y7p7dk/glint_28_saturday_nov_28_hard/)** · **🎬 [Demo video](https://youtu.be/8YDWjDicy8g)** · App: [developers.reddit.com/apps/glint-dailyy](https://developers.reddit.com/apps/glint-dailyy)
 
 [![Watch the demo](https://img.youtube.com/vi/8YDWjDicy8g/hqdefault.jpg)](https://youtu.be/8YDWjDicy8g)
+
+## Gallery
+| | |
+|---|---|
+| ![Cover](docs/gallery/1-cover.png) | ![Gameplay](docs/gallery/2-gameplay.png) |
+| ![Perfect path and results](docs/gallery/3-perfect-and-results.png) | ![Crowd spectrum](docs/gallery/4-crowd-spectrum.png) |
+
+![A week of boards](docs/gallery/5-a-week-of-boards.png)
 
 ## The daily loop
 - **A new board every day**, posted automatically at 00:01 UTC by the Devvit scheduler (`Glint #28 · Saturday, Nov 28 · Hard`).
@@ -44,4 +54,4 @@ npm run dev                          # devvit playtest on your test subreddit
 npm run deploy                       # devvit upload
 ```
 
-Built for Reddit's Game of the Day Hackathon 2026, starting from Reddit's `devvit-template-react`. Developed with Claude Code as a coding assistant.
+Built for Reddit's Game of the Day Hackathon 2026 by u/One_Heat_979 (not a port; original game), starting from Reddit's `devvit-template-react`. Developed with Claude Code as a coding assistant.
