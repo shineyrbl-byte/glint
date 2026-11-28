@@ -1,3 +1,45 @@
 # ✨ Glint
 
-One beam of light a day. A daily puzzle for Reddit, built on Devvit Web. Work in progress for Reddit's Game of the Day Hackathon.
+**One beam of light a day.**
+
+A daily puzzle for Reddit, built on Devvit Web. Every day there's a fresh board of mirrors, dark walls and crystals. Aim your one beam, fire, and watch it bounce. Light every crystal to get a *perfect glint*. You have three shots, and your best one counts.
+
+Then comes the fun part: the **crowd spectrum** shows where everyone in the sub aimed. You can see how close the community came to the razor-thin perfect angle, and how many nailed it first try.
+
+<!-- demo post link goes here after upload -->
+
+## The daily loop
+- **A new board every day**, posted automatically at 00:01 UTC by the Devvit scheduler (`Glint #28 · Saturday, Nov 28 · Hard`).
+- **Fair and calibrated.** Boards are generated from the date, and every one is checked by sweeping every aim angle, so a perfect shot always exists. The perfect window narrows through the week: about 3° on Monday ("Gentle") down to about 0.7° on Sunday ("Fiendish"), with more crystals, mirrors and walls each day.
+- **Three shots, best counts.** A dashed guide shows the first leg and a hint of the first bounce. The rest is reading the mirrors.
+- **One result card:** your score, streak, the share of players who got a perfect, the crowd spectrum, a score distribution, a **Share result** button (an emoji line to paste in the comments) and opt-in **streak flair**.
+- **After you finish**, closing the card reveals a perfect path on the board.
+- **Old posts stay playable** as an archive. Streaks count today's puzzle only.
+
+```
+Glint #28 · Hard
+✨✨✨✨✨✨
+Perfect glint in 3 · 🔥4
+```
+
+## How it works
+| Part | File |
+|---|---|
+| Puzzle engine: beam tracing (reflection, crystals, walls), seeded generation that builds a solution path first and then adds decoys, weekday difficulty | `src/shared/glint.ts` (+ tests) |
+| Server (Hono on Devvit): daily post creation, **server-verified shots** (the client sends an angle and the server re-traces it, so scores can't be faked), streaks, crowd stats in Redis, flair | `src/server/` |
+| Client (React + canvas): glowing board, drag-to-aim with ±0.1° fine controls, beam animation that lights crystals as it reaches them, result card | `src/client/` |
+| Feed card (inline): today's board, date, players so far, Play | `src/client/splash.tsx` |
+
+Reddit features used: scheduled daily posts, Redis, per-post day data, user flair, inline and expanded post views, and a moderator menu action ("Post today's Glint").
+
+## Develop
+```bash
+npm install
+npm run test:unit                    # engine tests: tracing, solvability, weekday calibration
+npm run build && node --experimental-strip-types scripts/preview.ts   # local preview with a fake crowd → http://localhost:5199
+npm run login                        # devvit login
+npm run dev                          # devvit playtest on your test subreddit
+npm run deploy                       # devvit upload
+```
+
+Built for Reddit's Game of the Day Hackathon 2026, starting from Reddit's `devvit-template-react`. Developed with Claude Code as a coding assistant.
