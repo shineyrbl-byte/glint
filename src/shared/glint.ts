@@ -214,6 +214,7 @@ function attempt(r: () => number, difficulty: number): Omit<Puzzle, 'day' | 'see
   const crystals: Crystal[] = [];
   for (let tries = 0; tries < 200 && crystals.length < nCrystals; tries++) {
     const s = path[Math.floor(r() * path.length)];
+    if (!s) continue;
     const f = 0.18 + r() * 0.64;
     const c = { x: s.a.x + (s.b.x - s.a.x) * f, y: s.a.y + (s.b.y - s.a.y) * f, r: CRYSTAL_R };
     if (!inside(c, 6)) continue;
@@ -249,7 +250,7 @@ function attempt(r: () => number, difficulty: number): Omit<Puzzle, 'day' | 'see
 /** The puzzle for a given day. Same day → same board, everywhere. */
 export function generate(day: number): Puzzle {
   const difficulty = weekdayIndex(day);
-  const [lo, hi] = WINDOW_TARGET[difficulty];
+  const [lo, hi] = WINDOW_TARGET[difficulty] ?? [0.5, 2];
   let fallback: Puzzle | null = null;
   for (let i = 0; i < 400; i++) {
     const seed = (day * 2654435761 + i * 40503) >>> 0;
