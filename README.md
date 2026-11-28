@@ -6,7 +6,7 @@ A daily puzzle for Reddit, built on Devvit Web. Every day there's a fresh board 
 
 Then comes the fun part: the **crowd spectrum** shows where everyone in the sub aimed. You can see how close the community came to the razor-thin perfect angle, and how many nailed it first try.
 
-**▶ Play: [r/glint_dailyy_dev](https://www.reddit.com/r/glint_dailyy_dev)** · **🎬 [Demo video](https://youtu.be/8YDWjDicy8g)** · App: [developers.reddit.com/apps/glint-dailyy](https://developers.reddit.com/apps/glint-dailyy)
+**▶ Play: [today's Glint on r/glint_dailyy_dev](https://www.reddit.com/r/glint_dailyy_dev/comments/1y7p7dk/glint_28_saturday_nov_28_hard/)** · **🎬 [Demo video](https://youtu.be/8YDWjDicy8g)** · App: [developers.reddit.com/apps/glint-dailyy](https://developers.reddit.com/apps/glint-dailyy)
 
 [![Watch the demo](https://img.youtube.com/vi/8YDWjDicy8g/hqdefault.jpg)](https://youtu.be/8YDWjDicy8g)
 
