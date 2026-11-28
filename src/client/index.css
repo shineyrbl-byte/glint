@@ -1,1 +1,23 @@
 @import 'tailwindcss';
+
+:root {
+  color-scheme: dark;
+  font-family: ui-rounded, 'SF Pro Rounded', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+html, body, #root { height: 100%; margin: 0; background: #0b0a1c; }
+button { cursor: pointer; }
+button:focus-visible { outline: 2px solid #ffd56a; outline-offset: 2px; }
+
+.glint-card { animation: rise 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.1); }
+@keyframes rise { from { transform: translateY(24px); opacity: 0; } }
+
+.glint-loader {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #ffd56a; box-shadow: 0 0 12px #ffd56a;
+  animation: pulse 1s ease-in-out infinite;
+}
+@keyframes pulse { 50% { transform: scale(0.6); opacity: 0.5; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .glint-card, .glint-loader { animation: none; }
+}
