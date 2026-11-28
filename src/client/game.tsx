@@ -106,11 +106,11 @@ export function App() {
           if (len >= a.total) { beam = a.pts; anim.current = null; }
         }
         const shots = me?.shots ?? [];
-        // while a beam is flying, the newest shot is drawn live rather than as a faint trace
+        // the newest shot stays lit as a glowing beam until the next one; earlier shots are faint traces
         const st: DrawState = {
           lit: litRef.current,
-          pastShots: (a ? shots.slice(0, -1) : shots).map((sh) => sh.points),
-          beam,
+          pastShots: shots.slice(0, -1).map((sh) => sh.points),
+          beam: beam ?? (done ? null : (shots.at(-1)?.points ?? null)),
           preview: firing ? null : preview,
           angle: done ? null : angle,
           reveal: done && !showCard ? reveal : null,
